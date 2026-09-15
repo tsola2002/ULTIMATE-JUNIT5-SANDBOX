@@ -56,7 +56,6 @@ class CalculatorTest {
     @Test
     void testLogicalMatchers(){
         int result = calculator.add(5,5);
-
         assertThat(result,
                 allOf(
                         greaterThan(5),

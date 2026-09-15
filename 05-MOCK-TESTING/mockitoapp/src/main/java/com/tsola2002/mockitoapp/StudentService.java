@@ -7,7 +7,6 @@ public class StudentService {
     public StudentService(StudentRepository repository) {
         this.repository = repository;
     }
-
     public String getStudentName(int id){
         Student student = repository.findStudentById(id);
         if (student == null) {

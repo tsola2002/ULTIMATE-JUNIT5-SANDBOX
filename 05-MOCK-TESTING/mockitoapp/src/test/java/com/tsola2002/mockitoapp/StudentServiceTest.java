@@ -22,7 +22,6 @@ class StudentServiceTest {
 
     @Test
     void getStudentName() {
-
         Student student =  new Student(1, "John");
         // call method and return fake student object
         when(studentRepository.findStudentById(1))

@@ -38,9 +38,6 @@ class CustomerControllerTest {
 
     @BeforeEach
     void setup(){
-
-        
-
     }
 
     @Test
